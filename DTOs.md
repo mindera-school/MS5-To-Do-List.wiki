@@ -189,11 +189,11 @@
 ```
 </details>
 <details>
-<summary>GET TASK</summary>
+<summary>GET TASK DETAILS</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}{userId}
 
 **Body:**
 
