@@ -530,7 +530,7 @@
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}{userId}
 
 **Body:**
 
