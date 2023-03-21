@@ -536,7 +536,16 @@
 
 ```json
 {
+    "taskId": "Integer",
+    "title": "String",
     "description": "String",
+    "isDone": "Boolean",
+    "date": "String",
+    "expired": "Boolean",
+    "isFavorite": "Boolean",
+    "position": "Integer",
+    "ParentId": "Integer",
+    "tagsURL": [tag, tag],
     "commentsURL": "String URL"
 }
 ```
