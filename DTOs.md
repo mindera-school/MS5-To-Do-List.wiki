@@ -520,13 +520,13 @@
     "isFavorite": "Boolean",
     "position": "Integer",
     "ParentId": "Integer",
-    "tagsURL": "String URL",
+    "tagsURL": [tag, tag],
     "fullTaskURL": "String URL"
 }
 ```
 </details>
 <details>
-<summary>GET TASK</summary>
+<summary>GET TASK DETAILS</summary>
 
 ## Request
 
@@ -536,16 +536,7 @@
 
 ```json
 {
-    "taskId": "Integer",
-    "title": "String",
     "description": "String",
-    "isDone": "Boolean",
-    "date": "String",
-    "expired": "Boolean",
-    "isFavorite": "Boolean",
-    "position": "Integer",
-    "ParentId": "Integer",
-    "tagsURL": "String URL",
     "commentsURL": "String URL"
 }
 ```
