@@ -545,7 +545,8 @@
     "isFavorite": "Boolean",
     "position": "Integer",
     "ParentId": "Integer",
-    "tagsURL": "String URL"
+    "tagsURL": "String URL",
+    "commentsURL": "String URL"
 }
 ```
 </details>
