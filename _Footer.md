@@ -1,1 +1,1 @@
-footer
+Mindera School
