@@ -43,13 +43,13 @@
 
 ## Request
 
-**Endpoint:** `PACH` http://localhost:8086/todo/users/profile_image
+**Endpoint:** `PACH` http://localhost:8086/todo/users/{userId}/profile-image
 
 **Body:**
 
 ```json
 {
-    "profileImage": "To be discussed"
+    "img": "String"
 }
 ```
 </details>
