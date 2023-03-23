@@ -1,5 +1,3 @@
-🚧 **This document is not finished** 🚧
-
 # How to use
 
 ## A user guide to MS5 ToDoList
