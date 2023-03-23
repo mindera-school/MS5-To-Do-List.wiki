@@ -43,13 +43,13 @@
 
 ## Request
 
-**Endpoint:** `PACH` http://localhost:8086/todo/users/{userId}/profile-image
+**Endpoint:** `PACH` http://localhost:8086/todo/users/profile_image
 
 **Body:**
 
 ```json
 {
-    "img": "String"
+    "profileImage": "To be discussed"
 }
 ```
 </details>
@@ -178,7 +178,7 @@
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/preview/{userId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/preview/{taskId}
 
 **Body:**
 
@@ -189,11 +189,11 @@
 ```
 </details>
 <details>
-<summary>GET TASK DETAILS</summary>
+<summary>GET TASK</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}/{userId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}
 
 **Body:**
 
@@ -204,11 +204,11 @@
 ```
 </details>
 <details>
-<summary>GET SUB TASKS</summary>
+<summary>GET ALL TASKS</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/sub-tasks/{parentId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{userId}
 
 **Body:**
 
@@ -502,16 +502,16 @@
 ```
 </details>
 <details>
-<summary>GET PREVIEW TASKS</summary>
+<summary>GET PREVIEW TASK</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/preview/{userId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/preview/{taskId}
 
 **Body:**
 
 ```json
-[{
+{
     "taskId": "Integer",
     "title": "String",
     "isDone": "Boolean",
@@ -520,28 +520,17 @@
     "isFavorite": "Boolean",
     "position": "Integer",
     "ParentId": "Integer",
-    "tagsURL": [tag, tag],
+    "tagsURL": "String URL",
     "fullTaskURL": "String URL"
-},
-    "taskId": "Integer",
-    "title": "String",
-    "isDone": "Boolean",
-    "date": "String",
-    "expired": "Boolean",
-    "isFavorite": "Boolean",
-    "position": "Integer",
-    "ParentId": "Integer",
-    "tagsURL": [tag, tag],
-    "fullTaskURL": "String URL"
-]
+}
 ```
 </details>
 <details>
-<summary>GET TASK DETAILS</summary>
+<summary>GET TASK</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}/{userId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{taskId}
 
 **Body:**
 
@@ -556,17 +545,16 @@
     "isFavorite": "Boolean",
     "position": "Integer",
     "ParentId": "Integer",
-    "tagsURL": [tag, tag],
-    "commentsURL": "String URL"
+    "tagsURL": "String URL"
 }
 ```
 </details>
 <details>
-<summary>GET SUB TASKS</summary>
+<summary>GET ALL TASKS</summary>
 
 ## Request
 
-**Endpoint:** `GET` http://localhost:8086/todo/tasks/sub-tasks/{parentId}
+**Endpoint:** `GET` http://localhost:8086/todo/tasks/{userId}
 
 **Body:**
 
