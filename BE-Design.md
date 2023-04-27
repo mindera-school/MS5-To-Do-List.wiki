@@ -41,7 +41,7 @@ The Comments table has a direct relationship with the Task table, with the objec
 
 <details>
 <summary><h2>Code</h2></summary>
-<img width="801" alt="image" src="https://github.com/Adan0k/images/blob/main/TODO_LIST/Captura%20de%20Tela%202023-04-27%20%C3%A0s%2014.10.14.png?raw=true">
+<img width="801" alt="image" src="https://user-images.githubusercontent.com/42160712/234883563-c90ab130-91ad-4287-8746-693e740d73ec.png">
 
 The code table has a direct relationship with the User table, with the objective of storing the codes for password reset.
 </details>
